@@ -1,0 +1,25 @@
+  @media  (max-widt:720px) { 
+    
+ }
+
+ body{text-align: center;}
+ol{font-size: 30px;}
+
+h2{font-size: 30px;} h3{font-size: 30px;}
+p{font-size: 20px;}
+
+a{font-size: 20px;}
+header {
+    background-color:rgb(73, 72, 72);
+    color: white;
+    padding: 1rem;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 1rem;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
